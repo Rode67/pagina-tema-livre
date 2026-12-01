@@ -1,6 +1,7 @@
 
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -95,24 +96,22 @@
                     </p>
                 </article>
 
-                
-<article class="card">
-    <img
-        src="img/bombardiro-crocodilo.png"
-        alt="Personagem Bombardiro Crocodilo"
-        class="personagem-img"
-    >
+                <article class="card">
+                    <img
+                        src="img/bombardiro-crocodilo.png"
+                        alt="Personagem Bombardiro Crocodilo"
+                        class="personagem-img"
+                    >
 
-    <h3>Bombardiro Crocodilo</h3>
+                    <h3>Bombardiro Crocodilo</h3>
 
-    <p>
-        Uma mistura completamente inesperada de crocodilo com avião.
-        Com sua aparência assustadora e seu jeito caótico, ele domina
-        os céus do universo brainrot. Sua presença é impossível de
-        ignorar e até os maiores betinhas respeitam sua aura.
-    </p>
-    </article>
-
+                    <p>
+                        Uma mistura completamente inesperada de crocodilo com avião.
+                        Com sua aparência assustadora e seu jeito caótico, ele domina
+                        os céus do universo brainrot. Sua presença é impossível de
+                        ignorar e até os maiores betinhas respeitam sua aura.
+                    </p>
+                </article>
 
             </div>
         </section>
@@ -127,6 +126,25 @@
             </p>
 
             <form id="auraForm">
+
+                <!-- Campo numérico obrigatório -->
+                <fieldset>
+                    <legend>Quantos brainrots você conhece?</legend>
+
+                    <label for="quantidade">
+                        Digite um número de 0 a 20:
+                    </label>
+
+                    <input
+                        type="number"
+                        id="quantidade"
+                        name="quantidade"
+                        min="0"
+                        max="20"
+                        step="1"
+                        required
+                    >
+                </fieldset>
 
                 <fieldset>
                     <legend>1. Quando um betinha tenta te moggar, o que você faz?</legend>
